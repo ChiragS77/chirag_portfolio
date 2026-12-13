@@ -1,0 +1,59 @@
+
+<section id="expertise" class="bg-surface py-14 md:py-[68px]">
+
+  <div class="container-site">
+
+    <p class="section-label mb-3">
+      <span class="text-gold">—</span>
+      &nbsp; 02 / TECHNICAL EXPERTISE
+    </p>
+
+    <h2 class="section-title mb-8">
+      Engineering capabilities
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2
+                lg:grid-cols-3 gap-4">
+
+      <div *ngFor="let item of expertise"
+           class="bg-white border border-gray-100
+                  p-5 md:p-6 hover:border-blue-300
+                  hover:-translate-y-1
+                  transition-all duration-300">
+
+        <div class="flex justify-between items-center">
+
+          <span class="text-[9px] text-gray-500">
+            {{ item.number }}
+          </span>
+
+          <span class="text-gray-300 text-sm">—</span>
+
+        </div>
+
+        <h3 class="text-[14px] font-semibold
+                   text-navy mt-3">
+          {{ item.title }}
+        </h3>
+
+        <p class="text-[10px] text-gray-500
+                  leading-[1.7] mt-2 min-h-[48px]">
+          {{ item.description }}
+        </p>
+
+        <div class="flex flex-wrap gap-1.5 mt-4">
+
+          <span *ngFor="let tag of item.tags"
+                class="tag">
+            {{ tag }}
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

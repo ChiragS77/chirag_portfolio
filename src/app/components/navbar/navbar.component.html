@@ -1,0 +1,78 @@
+
+<nav class="sticky top-0 z-50 bg-white border-b border-gray-100">
+
+  <div class="container-site h-[58px] flex items-center justify-between">
+
+    <!-- Logo -->
+<a href="#home"
+   (click)="closeMenu()"
+   class="flex items-center gap-2">
+
+  <span class="w-[2px] h-6 bg-gold"></span>
+
+  <span class="text-[13px] font-bold tracking-wider text-navy">
+    CHIRAG DESHMUKH
+  </span>
+
+</a>
+
+<!-- Desktop Navigation -->
+<div class="hidden md:flex items-center gap-7">
+
+  <a href="#home" class="nav-link active">Home</a>
+  <a href="#about" class="nav-link">About</a>
+  <a href="#expertise" class="nav-link">Expertise</a>
+  <a href="#projects" class="nav-link">Projects</a>
+  <a href="#experience" class="nav-link">Experience</a>
+  <a href="#contact" class="nav-link">Contact</a>
+
+  <a href="assets/Chirag-Resume.pdf"
+     download
+     class="border border-[#D9D5C8] px-4 py-3
+            text-[12px] font-semibold text-navy
+            hover:bg-surface transition">
+
+    Download Resume ↓
+
+  </a>
+
+</div>
+
+    <!-- Mobile menu button -->
+    <button
+      class="md:hidden text-navy text-xl"
+      (click)="toggleMenu()"
+      [attr.aria-expanded]="menuOpen"
+      aria-label="Toggle menu">
+
+      {{ menuOpen ? '✕' : '☰' }}
+
+    </button>
+
+  </div>
+
+  <!-- Mobile menu -->
+  <div *ngIf="menuOpen"
+       class="md:hidden bg-white border-t border-gray-100 px-6 py-5">
+
+    <div class="flex flex-col gap-5">
+
+      <a href="#home" (click)="closeMenu()" class="mobile-link">Home</a>
+      <a href="#about" (click)="closeMenu()" class="mobile-link">About</a>
+      <a href="#expertise" (click)="closeMenu()" class="mobile-link">Expertise</a>
+      <a href="#projects" (click)="closeMenu()" class="mobile-link">Projects</a>
+      <a href="#experience" (click)="closeMenu()" class="mobile-link">Experience</a>
+      <a href="#contact" (click)="closeMenu()" class="mobile-link">Contact</a>
+
+      <a href="assets/Chirag-Resume.pdf"
+         download
+         (click)="closeMenu()"
+         class="primary-btn">
+        Download Resume ↓
+      </a>
+
+    </div>
+
+  </div>
+
+</nav>
