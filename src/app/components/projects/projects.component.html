@@ -1,35 +1,36 @@
 
-<section id="projects" class="relative overflow-hidden bg-[#0B1020] py-16 md:py-24">
+<section id="projects" class="relative overflow-hidden bg-[#FFF4DC] py-16 md:py-24">
 
-  <!-- Background glow -->
-  <div class="pointer-events-none absolute -top-32 -left-32
-              h-80 w-80 rounded-full bg-blue-600/10 blur-[110px]">
+  <!-- Decorative background shapes -->
+  <div class="pointer-events-none absolute -top-20 -right-20
+              h-64 w-64 rounded-full border-[25px]
+              border-[#F4C94F]/30">
   </div>
 
-  <div class="pointer-events-none absolute top-1/2 -right-32
-              h-80 w-80 rounded-full bg-purple-600/10 blur-[110px]">
+  <div class="pointer-events-none absolute bottom-20 -left-20
+              h-64 w-64 rounded-full bg-[#E94132]/10">
   </div>
 
   <div class="container-site relative z-10">
 
     <!-- SECTION HEADING -->
-    <div class="mb-12 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+    <div class="mb-12 flex flex-col justify-between gap-5
+                md:flex-row md:items-end">
 
       <div>
-        <p class="mb-3 text-[10px] font-bold tracking-[0.22em] text-cyan-400">
+        <p class="mb-3 text-[10px] font-black tracking-[0.2em]
+                  text-[#E94132]">
           — 03 / ENGINEERING WORK
         </p>
 
-        <h2 class="text-3xl font-bold tracking-tight text-white md:text-4xl">
+        <h2 class="text-3xl font-black tracking-tight
+                   text-[#251D19] md:text-4xl">
           Projects built to
-          <span class="bg-gradient-to-r from-cyan-400 to-violet-400
-                       bg-clip-text text-transparent">
-            solve problems.
-          </span>
+          <span class="text-[#E94132]">solve problems.</span>
         </h2>
       </div>
 
-      <p class="max-w-[290px] text-xs leading-6 text-slate-400">
+      <p class="max-w-[300px] text-xs leading-6 text-[#6B6258]">
         A closer look at the problems, architecture and engineering
         decisions behind my full-stack applications.
       </p>
@@ -38,56 +39,75 @@
 
 
     <!-- PROJECT CASE STUDIES -->
-    <div class="space-y-8">
+    <div class="space-y-12">
 
       <article *ngFor="let project of projects; let i = index"
-        class="overflow-hidden rounded-2xl border border-white/10
-               bg-[#111A2E] shadow-2xl shadow-black/20">
+        class="overflow-hidden rounded-3xl border-2 border-[#251D19]
+               bg-[#FFFDF7] shadow-[7px_7px_0px_#251D19]">
 
-        <!-- TOP PROJECT HEADER -->
-        <div class="relative overflow-hidden border-b border-white/10
-                    p-6 md:p-8"
-             [ngClass]="project.headerClass">
+        <!-- PROJECT HEADER -->
+        <div class="relative overflow-hidden border-b-2
+                    border-[#251D19] p-6 md:p-9"
+             [ngClass]="i % 2 === 0
+               ? 'bg-[#F4C94F]'
+               : 'bg-[#E94132]'">
 
-          <div class="absolute -right-10 -top-20 h-56 w-56
-                      rounded-full bg-white/5 blur-3xl">
+          <!-- Decorative circle -->
+          <div class="pointer-events-none absolute -right-10 -top-16
+                      h-56 w-56 rounded-full border-[25px]
+                      border-white/20">
           </div>
 
           <div class="relative z-10">
 
-            <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="mb-6 flex flex-wrap items-center
+                        justify-between gap-3">
 
-              <span class="text-[10px] font-bold tracking-[0.2em]"
-                    [ngClass]="project.accentText">
+              <span class="rounded-full border-2 border-[#251D19]
+                           bg-[#FFFDF7] px-3 py-1.5
+                           text-[9px] font-black tracking-wider
+                           text-[#251D19]">
                 PROJECT 0{{ i + 1 }} / {{ project.category }}
               </span>
 
-              <span class="rounded-full border border-white/15
-                           bg-white/5 px-3 py-1 text-[9px] text-slate-300">
+              <span class="rounded-full border-2 border-[#251D19]
+                           bg-[#251D19] px-3 py-1.5
+                           text-[9px] font-bold text-white">
                 {{ project.type }}
               </span>
 
             </div>
 
-            <h3 class="max-w-2xl text-2xl font-bold tracking-tight
-                       text-white md:text-3xl">
+            <h3 class="max-w-3xl text-2xl font-black
+                       leading-tight tracking-tight
+                       text-[#251D19] md:text-3xl">
+
               {{ project.title }}
+
             </h3>
 
-            <p class="mt-3 max-w-2xl text-xs leading-6 text-slate-300 md:text-sm">
+            <p class="mt-4 max-w-2xl text-xs font-medium
+                      leading-7 text-[#3E342D] md:text-sm">
+
               {{ project.description }}
+
             </p>
 
-            <div class="mt-6 flex flex-wrap gap-3">
+            <!-- PROJECT LINKS -->
+            <div class="mt-7 flex flex-wrap gap-3">
 
-              <a [href]="project.github"
+              <a *ngIf="project.github"
+                 [href]="project.github"
                  target="_blank"
                  rel="noopener noreferrer"
-                 class="rounded-lg bg-white px-4 py-2.5
-                        text-[11px] font-bold text-[#111827]
-                        transition hover:bg-cyan-100">
+                 class="inline-flex items-center gap-2
+                        rounded-xl border-2 border-[#251D19]
+                        bg-[#251D19] px-5 py-3
+                        text-[11px] font-bold text-white
+                        transition-all hover:-translate-y-1
+                        hover:bg-[#3D3028]">
 
-                GitHub ↗
+                GitHub <span>↗</span>
 
               </a>
 
@@ -95,19 +115,22 @@
                  [href]="project.demo"
                  target="_blank"
                  rel="noopener noreferrer"
-                 class="rounded-lg border border-white/20
-                        px-4 py-2.5 text-[11px] font-semibold
-                        text-white transition hover:bg-white/10">
+                 class="inline-flex items-center gap-2
+                        rounded-xl border-2 border-[#251D19]
+                        bg-[#FFFDF7] px-5 py-3
+                        text-[11px] font-bold text-[#251D19]
+                        transition-all hover:-translate-y-1">
 
-                Live demo ↗
+                Live demo <span>↗</span>
 
               </a>
 
               <span *ngIf="!project.demo"
-                    class="rounded-lg border border-white/10
-                           px-4 py-2.5 text-[11px] text-slate-400">
+                    class="rounded-xl border-2 border-[#251D19]/30
+                           bg-white/40 px-4 py-3
+                           text-[10px] font-bold text-[#51463C]">
 
-                Demo coming soon
+                Live demo not available
 
               </span>
 
@@ -117,21 +140,22 @@
         </div>
 
 
-        <!-- PROJECT BODY -->
-        <div class="grid grid-cols-1 gap-8 p-6 md:p-8 lg:grid-cols-2">
+        <!-- PROJECT DETAILS -->
+        <div class="grid grid-cols-1 gap-8 p-6 md:p-9
+                    lg:grid-cols-2">
 
           <!-- LEFT COLUMN -->
-          <div class="space-y-8">
+          <div class="space-y-9">
 
             <!-- PROBLEM -->
             <div>
 
-              <p class="mb-3 text-[10px] font-bold tracking-[0.18em]"
-                 [ngClass]="project.accentText">
+              <p class="mb-3 text-[10px] font-black
+                        tracking-[0.15em] text-[#E94132]">
                 01 / THE PROBLEM
               </p>
 
-              <p class="text-xs leading-7 text-slate-300">
+              <p class="text-xs leading-7 text-[#51463C]">
                 {{ project.problem }}
               </p>
 
@@ -141,34 +165,38 @@
             <!-- ARCHITECTURE -->
             <div>
 
-              <p class="mb-4 text-[10px] font-bold tracking-[0.18em]"
-                 [ngClass]="project.accentText">
+              <p class="mb-4 text-[10px] font-black
+                        tracking-[0.15em] text-[#E94132]">
                 02 / SYSTEM ARCHITECTURE
               </p>
 
-              <div class="rounded-xl border border-white/10
-                          bg-[#0B1222] p-4">
+              <div class="rounded-2xl border-2 border-[#251D19]
+                          bg-[#FFF4DC] p-4 md:p-5">
 
                 <div class="flex flex-col items-center gap-2">
 
-                  <ng-container *ngFor="let step of project.architecture; let last = last">
+                  <ng-container
+                    *ngFor="let step of project.architecture; let last = last">
 
-                    <div class="w-full rounded-lg border border-white/10
-                                bg-[#18243B] px-3 py-3 text-center">
+                    <div class="w-full rounded-xl border-2
+                                border-[#251D19] bg-[#FFFDF7]
+                                px-4 py-3 text-center
+                                shadow-[3px_3px_0px_#251D19]">
 
-                      <p class="text-[9px] font-bold text-slate-500">
+                      <p class="text-[9px] font-black
+                                tracking-wider text-[#9A8977]">
                         {{ step.label }}
                       </p>
 
-                      <p class="mt-1 text-xs font-semibold text-white">
+                      <p class="mt-1 text-xs font-black
+                                text-[#251D19]">
                         {{ step.value }}
                       </p>
 
                     </div>
 
                     <span *ngIf="!last"
-                          class="text-lg"
-                          [ngClass]="project.accentText">
+                          class="text-xl font-black text-[#E94132]">
                       ↓
                     </span>
 
@@ -176,8 +204,12 @@
 
                 </div>
 
-                <p class="mt-4 text-center text-[9px] text-slate-500">
+                <p class="mt-5 rounded-lg bg-[#F4C94F]/40
+                          p-3 text-center text-[10px]
+                          font-medium leading-5 text-[#51463C]">
+
                   {{ project.architectureNote }}
+
                 </p>
 
               </div>
@@ -188,18 +220,21 @@
             <!-- TECHNOLOGIES -->
             <div>
 
-              <p class="mb-3 text-[10px] font-bold tracking-[0.18em]"
-                 [ngClass]="project.accentText">
+              <p class="mb-4 text-[10px] font-black
+                        tracking-[0.15em] text-[#E94132]">
                 03 / TECHNOLOGIES
               </p>
 
               <div class="flex flex-wrap gap-2">
 
                 <span *ngFor="let tech of project.technologies"
-                      class="rounded-md border border-white/10
-                             bg-white/[0.04] px-3 py-2
-                             text-[10px] font-medium text-slate-300">
+                      class="rounded-lg border-2 border-[#251D19]
+                             bg-[#FFF4DC] px-3 py-2
+                             text-[10px] font-bold text-[#251D19]
+                             shadow-[2px_2px_0px_#251D19]">
+
                   {{ tech }}
+
                 </span>
 
               </div>
@@ -210,27 +245,28 @@
 
 
           <!-- RIGHT COLUMN -->
-          <div class="space-y-8">
+          <div class="space-y-9">
 
             <!-- FEATURES -->
             <div>
 
-              <p class="mb-4 text-[10px] font-bold tracking-[0.18em]"
-                 [ngClass]="project.accentText">
+              <p class="mb-4 text-[10px] font-black
+                        tracking-[0.15em] text-[#E94132]">
                 04 / KEY FEATURES
               </p>
 
               <div class="space-y-3">
 
                 <div *ngFor="let feature of project.features"
-                     class="flex items-start gap-3">
+                     class="flex items-start gap-3
+                            rounded-xl border-2 border-[#251D19]/10
+                            bg-[#FFF4DC]/60 p-3">
 
-                  <span class="mt-0.5 text-sm"
-                        [ngClass]="project.accentText">
+                  <span class="mt-0.5 font-black text-[#E94132]">
                     ✦
                   </span>
 
-                  <p class="text-xs leading-6 text-slate-300">
+                  <p class="text-xs leading-6 text-[#51463C]">
                     {{ feature }}
                   </p>
 
@@ -241,36 +277,62 @@
             </div>
 
 
-            <!-- CHALLENGES -->
+            <!-- CHALLENGES AND SOLUTIONS -->
             <div>
 
-              <p class="mb-4 text-[10px] font-bold tracking-[0.18em]"
-                 [ngClass]="project.accentText">
+              <p class="mb-4 text-[10px] font-black
+                        tracking-[0.15em] text-[#E94132]">
                 05 / CHALLENGES & SOLUTIONS
               </p>
 
               <div class="space-y-4">
 
                 <div *ngFor="let item of project.challenges"
-                     class="rounded-xl border border-white/10
-                            bg-white/[0.03] p-4">
+                     class="rounded-2xl border-2 border-[#251D19]
+                            bg-[#FFFDF7] p-4
+                            shadow-[3px_3px_0px_#251D19]">
 
-                  <p class="mb-2 text-[10px] font-bold text-white">
-                    Challenge
-                  </p>
+                  <div class="mb-2 flex items-center gap-2">
 
-                  <p class="text-xs leading-6 text-slate-400">
+                    <span class="flex h-6 w-6 items-center
+                                 justify-center rounded-full
+                                 bg-[#E94132] text-[10px]
+                                 font-black text-white">
+                      !
+                    </span>
+
+                    <p class="text-[10px] font-black
+                              text-[#251D19]">
+                      Challenge
+                    </p>
+
+                  </div>
+
+                  <p class="text-xs leading-6 text-[#6B6258]">
                     {{ item.challenge }}
                   </p>
 
-                  <div class="my-3 h-px bg-white/10"></div>
+                  <div class="my-4 border-t border-dashed
+                              border-[#251D19]/20">
+                  </div>
 
-                  <p class="mb-2 text-[10px] font-bold"
-                     [ngClass]="project.accentText">
-                    Solution
-                  </p>
+                  <div class="mb-2 flex items-center gap-2">
 
-                  <p class="text-xs leading-6 text-slate-300">
+                    <span class="flex h-6 w-6 items-center
+                                 justify-center rounded-full
+                                 bg-[#F4C94F] text-[11px]
+                                 font-black text-[#251D19]">
+                      ✓
+                    </span>
+
+                    <p class="text-[10px] font-black
+                              text-[#251D19]">
+                      Solution
+                    </p>
+
+                  </div>
+
+                  <p class="text-xs leading-6 text-[#51463C]">
                     {{ item.solution }}
                   </p>
 
@@ -281,6 +343,21 @@
             </div>
 
           </div>
+
+        </div>
+
+
+        <!-- PROJECT FOOTER STRIP -->
+        <div class="border-t-2 border-[#251D19]
+                    bg-[#F4C94F]/40 px-6 py-4 md:px-9">
+
+          <p class="text-[9px] font-black tracking-[0.15em]
+                    text-[#6B6258]">
+
+            PROJECT 0{{ i + 1 }} —
+            {{ project.category }}
+
+          </p>
 
         </div>
 

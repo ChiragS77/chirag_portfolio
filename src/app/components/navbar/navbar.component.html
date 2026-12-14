@@ -1,49 +1,72 @@
 
-<nav class="sticky top-0 z-50 bg-white border-b border-gray-100">
+<nav class="sticky top-0 z-50 border-b-2 border-[#251D19]
+            bg-[#FFFDF7]">
 
-  <div class="container-site h-[58px] flex items-center justify-between">
+  <div class="container-site flex h-[68px]
+              items-center justify-between">
 
-    <!-- Logo -->
-<a href="#home"
-   (click)="closeMenu()"
-   class="flex items-center gap-2">
+    <!-- LOGO -->
+    <a href="#home"
+       (click)="closeMenu()"
+       class="group flex items-center gap-3">
 
-  <span class="w-[2px] h-6 bg-gold"></span>
+      <span class="h-8 w-1.5 rounded-full bg-[#E94132]
+                   transition-all group-hover:h-10">
+      </span>
 
-  <span class="text-[13px] font-bold tracking-wider text-navy">
-    CHIRAG DESHMUKH
-  </span>
+      <span class="text-[12px] font-black
+                   tracking-[0.12em] text-[#251D19]
+                   sm:text-[13px]">
 
-</a>
+        CHIRAG DESHMUKH<span class="text-[#E94132]">.</span>
 
-<!-- Desktop Navigation -->
-<div class="hidden md:flex items-center gap-7">
+      </span>
 
-  <a href="#home" class="nav-link active">Home</a>
-  <a href="#about" class="nav-link">About</a>
-  <a href="#expertise" class="nav-link">Expertise</a>
-  <a href="#projects" class="nav-link">Projects</a>
-  <a href="#experience" class="nav-link">Experience</a>
-  <a href="#contact" class="nav-link">Contact</a>
+    </a>
 
-  <a href="assets/Chirag-Resume.pdf"
-     download
-     class="border border-[#D9D5C8] px-4 py-3
-            text-[12px] font-semibold text-navy
-            hover:bg-surface transition">
 
-    Download Resume ↓
+    <!-- DESKTOP NAVIGATION -->
+    <div class="hidden items-center gap-6 lg:flex">
 
-  </a>
+      <a href="#home" class="nav-item">Home</a>
+      <a href="#about" class="nav-item">About</a>
+      <a href="#expertise" class="nav-item">Expertise</a>
+      <a href="#projects" class="nav-item">Projects</a>
+      <a href="#experience" class="nav-item">Experience</a>
+      <a href="#contact" class="nav-item">Contact</a>
 
-</div>
+      <!-- RESUME BUTTON -->
+      <a href="assets/Chirag-Resume.pdf"
+         download
+         class="rounded-lg border-2 border-[#251D19]
+                bg-[#F4C94F] px-4 py-2.5
+                text-[10px] font-black text-[#251D19]
+                shadow-[3px_3px_0px_#251D19]
+                transition-all
+                hover:-translate-y-1
+                hover:shadow-[5px_5px_0px_#251D19]">
 
-    <!-- Mobile menu button -->
+        Resume ↓
+
+      </a>
+
+    </div>
+
+
+    <!-- MOBILE MENU BUTTON -->
     <button
-      class="md:hidden text-navy text-xl"
+      type="button"
+      class="flex h-10 w-10 items-center
+             justify-center rounded-lg
+             border-2 border-[#251D19]
+             bg-[#F4C94F] text-lg font-black
+             text-[#251D19] shadow-[2px_2px_0px_#251D19]
+             transition-all hover:-translate-y-0.5
+             lg:hidden"
       (click)="toggleMenu()"
       [attr.aria-expanded]="menuOpen"
-      aria-label="Toggle menu">
+      aria-controls="mobile-navigation"
+      aria-label="Toggle navigation menu">
 
       {{ menuOpen ? '✕' : '☰' }}
 
@@ -51,24 +74,51 @@
 
   </div>
 
-  <!-- Mobile menu -->
+
+  <!-- MOBILE NAVIGATION -->
   <div *ngIf="menuOpen"
-       class="md:hidden bg-white border-t border-gray-100 px-6 py-5">
+       id="mobile-navigation"
+       class="border-t-2 border-[#251D19]
+              bg-[#FFF4DC] px-6 py-6 lg:hidden">
 
-    <div class="flex flex-col gap-5">
+    <div class="flex flex-col gap-2">
 
-      <a href="#home" (click)="closeMenu()" class="mobile-link">Home</a>
-      <a href="#about" (click)="closeMenu()" class="mobile-link">About</a>
-      <a href="#expertise" (click)="closeMenu()" class="mobile-link">Expertise</a>
-      <a href="#projects" (click)="closeMenu()" class="mobile-link">Projects</a>
-      <a href="#experience" (click)="closeMenu()" class="mobile-link">Experience</a>
-      <a href="#contact" (click)="closeMenu()" class="mobile-link">Contact</a>
+      <a href="#home" (click)="closeMenu()" class="mobile-nav-item">
+        Home
+      </a>
 
+      <a href="#about" (click)="closeMenu()" class="mobile-nav-item">
+        About
+      </a>
+
+      <a href="#expertise" (click)="closeMenu()" class="mobile-nav-item">
+        Expertise
+      </a>
+
+      <a href="#projects" (click)="closeMenu()" class="mobile-nav-item">
+        Projects
+      </a>
+
+      <a href="#experience" (click)="closeMenu()" class="mobile-nav-item">
+        Experience
+      </a>
+
+      <a href="#contact" (click)="closeMenu()" class="mobile-nav-item">
+        Contact
+      </a>
+
+
+      <!-- MOBILE RESUME BUTTON -->
       <a href="assets/Chirag-Resume.pdf"
          download
          (click)="closeMenu()"
-         class="primary-btn">
+         class="mt-3 rounded-xl border-2 border-[#251D19]
+                bg-[#E94132] px-5 py-3.5
+                text-center text-xs font-black
+                text-white shadow-[4px_4px_0px_#251D19]">
+
         Download Resume ↓
+
       </a>
 
     </div>

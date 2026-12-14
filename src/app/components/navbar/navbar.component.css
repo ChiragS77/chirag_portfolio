@@ -1,0 +1,47 @@
+
+/* Desktop Navigation */
+.nav-item {
+  position: relative;
+  color: #51463C;
+  font-size: 12px;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.nav-item:hover {
+  color: #E94132;
+}
+
+.nav-item::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #E94132;
+  transition: width 0.2s ease;
+}
+
+.nav-item:hover::after {
+  width: 100%;
+}
+
+
+/* Mobile Navigation */
+.mobile-nav-item {
+  display: block;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: #251D19;
+  font-size: 12px;
+  font-weight: 800;
+  transition: all 0.2s ease;
+}
+
+.mobile-nav-item:hover {
+  border-color: #251D19;
+  background: #F4C94F;
+  transform: translateX(4px);
+}

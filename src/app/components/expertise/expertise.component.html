@@ -1,56 +1,153 @@
 
-<section id="expertise" class="bg-surface py-14 md:py-[68px]">
+<section id="expertise" class="relative overflow-hidden
+                              bg-[#FFFDF7] py-16 md:py-24">
 
-  <div class="container-site">
+  <!-- Decorative background -->
+  <div class="pointer-events-none absolute -right-20 top-10
+              h-64 w-64 rounded-full bg-[#F4C94F]/15">
+  </div>
 
-    <p class="section-label mb-3">
-      <span class="text-gold">—</span>
-      &nbsp; 02 / TECHNICAL EXPERTISE
-    </p>
+  <div class="pointer-events-none absolute -left-20 bottom-10
+              h-56 w-56 rounded-full border-[22px]
+              border-[#E94132]/10">
+  </div>
 
-    <h2 class="section-title mb-8">
-      Engineering capabilities
-    </h2>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2
-                lg:grid-cols-3 gap-4">
+  <div class="container-site relative z-10">
 
-      <div *ngFor="let item of expertise"
-           class="bg-white border border-gray-100
-                  p-5 md:p-6 hover:border-blue-300
+    <!-- SECTION HEADING -->
+    <div class="mb-10">
+
+      <p class="mb-3 text-[10px] font-black
+                tracking-[0.2em] text-[#E94132]">
+
+        — 02 / TECHNICAL EXPERTISE
+
+      </p>
+
+      <div class="flex flex-col justify-between gap-4
+                  md:flex-row md:items-end">
+
+        <h2 class="text-3xl font-black tracking-tight
+                   text-[#251D19] md:text-4xl">
+
+          Engineering
+          <span class="text-[#E94132]">capabilities.</span>
+
+        </h2>
+
+        <p class="max-w-[280px] text-xs leading-6
+                  text-[#6B6258]">
+
+          The tools and technologies I use to build
+          full-stack applications and solve problems.
+
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- EXPERTISE CARDS -->
+    <div class="grid grid-cols-1 gap-5
+                sm:grid-cols-2 lg:grid-cols-3">
+
+      <div *ngFor="let item of expertise; let i = index"
+           class="group relative overflow-hidden
+                  rounded-2xl border-2 border-[#251D19]
+                  bg-[#FFF4DC] p-5 md:p-6
+                  shadow-[4px_4px_0px_#251D19]
+                  transition-all duration-300
                   hover:-translate-y-1
-                  transition-all duration-300">
+                  hover:shadow-[7px_7px_0px_#251D19]">
 
-        <div class="flex justify-between items-center">
 
-          <span class="text-[9px] text-gray-500">
+        <!-- CARD TOP -->
+        <div class="flex items-center justify-between">
+
+          <span class="rounded-lg border-2 border-[#251D19]
+                       bg-[#F4C94F] px-3 py-1
+                       text-[9px] font-black
+                       text-[#251D19]">
+
             {{ item.number }}
+
           </span>
 
-          <span class="text-gray-300 text-sm">—</span>
+          <span class="text-xl font-black
+                       text-[#E94132] transition-transform
+                       group-hover:rotate-12">
+
+            ✳
+
+          </span>
 
         </div>
 
-        <h3 class="text-[14px] font-semibold
-                   text-navy mt-3">
+
+        <!-- TITLE -->
+        <h3 class="mt-6 text-base font-black
+                   tracking-tight text-[#251D19]">
+
           {{ item.title }}
+
         </h3>
 
-        <p class="text-[10px] text-gray-500
-                  leading-[1.7] mt-2 min-h-[48px]">
+
+        <!-- DESCRIPTION -->
+        <p class="mt-3 min-h-[55px] text-xs
+                  leading-6 text-[#6B6258]">
+
           {{ item.description }}
+
         </p>
 
-        <div class="flex flex-wrap gap-1.5 mt-4">
+
+        <!-- TECHNOLOGY TAGS -->
+        <div class="mt-5 flex flex-wrap gap-2">
 
           <span *ngFor="let tag of item.tags"
-                class="tag">
+                class="rounded-lg border border-[#251D19]/30
+                       bg-[#FFFDF7] px-2.5 py-1.5
+                       text-[9px] font-bold
+                       text-[#51463C]">
+
             {{ tag }}
+
           </span>
 
+        </div>
+
+
+        <!-- BOTTOM ACCENT -->
+        <div class="absolute bottom-0 left-0 h-1.5 w-0
+                    bg-[#E94132] transition-all duration-300
+                    group-hover:w-full">
         </div>
 
       </div>
+
+    </div>
+
+
+    <!-- BOTTOM NOTE -->
+    <div class="mt-9 flex flex-col items-center
+                justify-center gap-2 rounded-2xl
+                border-2 border-[#251D19]
+                bg-[#F4C94F] px-5 py-5 text-center
+                sm:flex-row sm:gap-3">
+
+      <span class="text-lg">✦</span>
+
+      <p class="text-[10px] font-black
+                tracking-wider text-[#251D19]">
+
+        ALWAYS LEARNING. ALWAYS BUILDING. ALWAYS IMPROVING.
+
+      </p>
+
+      <span class="text-lg">✦</span>
 
     </div>
 

@@ -1,183 +1,452 @@
 
-<section id="home" class="container-site py-12 md:py-[58px]">
+<section id="home"
+         class="relative overflow-hidden bg-[#FFF4DC]
+                py-16 md:py-24">
 
-  <div class="grid grid-cols-1 md:grid-cols-[1.2fr_0.8fr]
-              gap-10 md:gap-16 items-center">
+  <!-- DECORATIVE BACKGROUND -->
+  <div class="pointer-events-none absolute -right-20 -top-20
+              h-72 w-72 rounded-full border-[30px]
+              border-[#F4C94F]/30">
+  </div>
 
-    <!-- LEFT SIDE -->
-    <div>
+  <div class="pointer-events-none absolute -bottom-20 -left-20
+              h-64 w-64 rounded-full bg-[#E94132]/10">
+  </div>
 
-      <p class="section-label mb-5">
-        <span class="text-gold">—</span>
-        &nbsp; JAVA FULL STACK DEVELOPER
-      </p>
 
-      <h1 class="text-[38px] sm:text-5xl md:text-[42px]
-                 lg:text-[46px] leading-[1.08]
-                 tracking-[-0.055em] font-bold text-navy">
+  <div class="container-site relative z-10">
 
-        Building Secure
+    <div class="grid grid-cols-1 items-center gap-12
+                md:grid-cols-[1.2fr_0.8fr]
+                md:gap-14">
 
-        <span class="block text-blue">
-          Scalable Applications.
-        </span>
 
-      </h1>
+      <!-- LEFT SIDE -->
+      <div>
 
-      <p class="text-sm text-muted leading-[1.8]
-                mt-5 max-w-[410px]">
+        <!-- INTRO LABEL -->
+        <div class="mb-6 inline-flex items-center gap-2
+                    rounded-full border-2 border-[#251D19]
+                    bg-[#F4C94F] px-4 py-2
+                    shadow-[3px_3px_0px_#251D19]">
 
-        Software Engineer focused on building reliable backend
-        services with Java and Spring Boot, developing responsive
-        interfaces with Angular, and designing scalable
-        applications using microservices.
+          <span class="h-2 w-2 rounded-full bg-[#E94132]"></span>
 
-      </p>
+          <span class="text-[9px] font-black
+                       tracking-[0.15em] text-[#251D19]">
 
-      <!-- EXPERIENCE -->
-      <div class="flex flex-wrap items-center gap-3 mt-5">
+            JAVA FULL STACK DEVELOPER
 
-        <span class="text-[11px] font-medium text-navy
-                     bg-surface border border-gray-200 px-3 py-2">
-          Software Engineer · IBM
-        </span>
+          </span>
 
-        <span class="text-[11px] text-muted">
-          January 2024 — Present
-        </span>
+        </div>
 
-      </div>
 
-      <!-- BUTTONS -->
-      <div class="flex flex-wrap gap-3 mt-7">
+        <!-- MAIN HEADING -->
+        <h1 class="max-w-2xl text-[42px] font-black
+                   leading-[1.05] tracking-[-0.05em]
+                   text-[#251D19]
+                   sm:text-5xl md:text-[52px]
+                   lg:text-[60px]">
 
-        <a href="#projects" class="primary-btn">
-          Explore projects ↗
-        </a>
+          Building Secure
 
-        <a href="#contact" class="secondary-btn">
-          Get in touch →
-        </a>
+          <span class="relative mt-2 block text-[#E94132]">
 
-      </div>
+            Scalable
 
-    </div>
+          </span>
 
-    <!-- RIGHT SIDE -->
-    <div class="bg-surface border border-gray-200 p-4 md:p-5">
+          <span class="block">
 
-      <div class="flex justify-between items-center mb-6">
+            Applications.
 
-        <p class="section-label">
-          <span class="text-gold">■</span>
-          &nbsp; APPLICATION ARCHITECTURE
+          </span>
+
+        </h1>
+
+
+        <!-- INTRODUCTION -->
+        <p class="mt-6 max-w-[450px]
+                  text-sm leading-8 text-[#6B6258]">
+
+          I'm Chirag Deshmukh, a Java Full Stack Developer
+          focused on building reliable backend services with
+          Java and Spring Boot, creating responsive interfaces
+          with Angular, and developing scalable applications
+          using microservices.
+
         </p>
 
-        <span class="text-[8px] text-gray-500">
-          01 / SYSTEM VIEW
-        </span>
 
-      </div>
+        <!-- EXPERIENCE -->
+        <div class="mt-6 flex flex-wrap items-center gap-3">
 
-      <div class="space-y-2">
+          <span class="inline-flex items-center gap-2
+                       rounded-xl border-2 border-[#251D19]
+                       bg-[#FFFDF7] px-4 py-2.5
+                       text-[11px] font-bold text-[#251D19]">
 
-        <!-- FRONTEND -->
-        <div class="bg-white border border-gray-100
-                    flex items-center justify-between p-3">
+            <span class="text-[#E94132]">✦</span>
 
-          <div class="flex items-center gap-3">
+            Software Engineer · IBM
 
-            <span class="text-[9px] text-gray-400">01</span>
+          </span>
 
-            <div>
-              <h3 class="text-[11px] font-semibold text-navy">
-                Frontend
-              </h3>
+          <span class="text-[10px] font-semibold
+                       text-[#8A7D6E]">
 
-              <p class="text-[9px] text-gray-400">
-                Angular · TypeScript · Tailwind CSS
-              </p>
-            </div>
+            January 2024 — Present
 
-          </div>
-
-          <span class="text-[8px] font-bold text-navy">UI</span>
+          </span>
 
         </div>
 
-        <!-- BACKEND -->
-        <div class="bg-blue-50 border border-blue-100
-                    flex items-center justify-between p-3">
 
-          <div class="flex items-center gap-3">
+        <!-- BUTTONS -->
+        <div class="mt-8 flex flex-wrap gap-4">
 
-            <span class="bg-blue text-white text-[9px] px-2 py-1">
-              02
+          <a href="#projects"
+             class="inline-flex items-center gap-2
+                    rounded-xl border-2 border-[#251D19]
+                    bg-[#E94132] px-6 py-3.5
+                    text-xs font-black text-white
+                    shadow-[4px_4px_0px_#251D19]
+                    transition-all
+                    hover:-translate-y-1
+                    hover:shadow-[6px_6px_0px_#251D19]
+                    active:translate-y-0">
+
+            Explore projects <span>↗</span>
+
+          </a>
+
+
+          <a href="#contact"
+             class="inline-flex items-center gap-2
+                    rounded-xl border-2 border-[#251D19]
+                    bg-[#FFFDF7] px-6 py-3.5
+                    text-xs font-black text-[#251D19]
+                    shadow-[4px_4px_0px_#251D19]
+                    transition-all
+                    hover:-translate-y-1
+                    hover:bg-[#F4C94F]
+                    hover:shadow-[6px_6px_0px_#251D19]">
+
+            Get in touch <span>→</span>
+
+          </a>
+
+        </div>
+
+
+        <!-- SMALL NOTE -->
+        <p class="mt-7 text-[9px] font-bold
+                  tracking-[0.15em] text-[#9A8977]">
+
+          JAVA • SPRING BOOT • ANGULAR • MYSQL
+
+        </p>
+
+      </div>
+
+
+      <!-- RIGHT SIDE: ARCHITECTURE CARD -->
+      <div class="relative">
+
+        <!-- DECORATIVE STICKER -->
+        <div class="absolute -right-3 -top-5 z-20
+                    rotate-6 rounded-lg border-2
+                    border-[#251D19] bg-[#E94132]
+                    px-4 py-2 shadow-[3px_3px_0px_#251D19]">
+
+          <span class="text-[9px] font-black
+                       tracking-wider text-white">
+
+            HOW I BUILD ✳
+
+          </span>
+
+        </div>
+
+
+        <div class="rounded-3xl border-2 border-[#251D19]
+                    bg-[#FFFDF7] p-5
+                    shadow-[7px_7px_0px_#251D19]
+                    md:p-6">
+
+
+          <!-- CARD HEADER -->
+          <div class="mb-7 flex items-center
+                      justify-between gap-3">
+
+            <div>
+
+              <p class="text-[9px] font-black
+                        tracking-[0.15em] text-[#E94132]">
+
+                APPLICATION ARCHITECTURE
+
+              </p>
+
+              <h2 class="mt-1 text-lg font-black
+                         text-[#251D19]">
+
+                System overview
+
+              </h2>
+
+            </div>
+
+            <span class="rounded-lg border-2
+                         border-[#251D19] bg-[#F4C94F]
+                         px-2.5 py-2 text-[9px]
+                         font-black text-[#251D19]">
+
+              01 / 03
+
             </span>
 
-            <div>
-              <h3 class="text-[11px] font-semibold text-navy">
-                Backend services
-              </h3>
+          </div>
 
-              <p class="text-[9px] text-gray-400">
-                Java · Spring Boot · REST APIs
-              </p>
+
+          <!-- ARCHITECTURE LAYERS -->
+          <div class="space-y-3">
+
+
+            <!-- FRONTEND -->
+            <div class="rounded-xl border-2 border-[#251D19]
+                        bg-[#FFF4DC] p-4">
+
+              <div class="flex items-center
+                          justify-between gap-3">
+
+                <div class="flex items-center gap-3">
+
+                  <span class="flex h-9 w-9
+                               items-center justify-center
+                               rounded-lg border-2
+                               border-[#251D19]
+                               bg-[#F4C94F]
+                               text-xs font-black text-[#251D19]">
+
+                    01
+
+                  </span>
+
+                  <div>
+
+                    <h3 class="text-xs font-black
+                               text-[#251D19]">
+
+                      Frontend
+
+                    </h3>
+
+                    <p class="mt-1 text-[9px]
+                              text-[#8A7D6E]">
+
+                      Angular · TypeScript · Tailwind CSS
+
+                    </p>
+
+                  </div>
+
+                </div>
+
+                <span class="text-[9px] font-black
+                             text-[#E94132]">
+
+                  UI
+
+                </span>
+
+              </div>
+
+            </div>
+
+
+            <!-- CONNECTOR -->
+            <div class="text-center text-xl
+                        font-black text-[#E94132]">
+
+              ↓
+
+            </div>
+
+
+            <!-- BACKEND -->
+            <div class="rounded-xl border-2 border-[#251D19]
+                        bg-[#E94132] p-4">
+
+              <div class="flex items-center
+                          justify-between gap-3">
+
+                <div class="flex items-center gap-3">
+
+                  <span class="flex h-9 w-9
+                               items-center justify-center
+                               rounded-lg border-2
+                               border-[#251D19]
+                               bg-[#FFFDF7]
+                               text-xs font-black text-[#251D19]">
+
+                    02
+
+                  </span>
+
+                  <div>
+
+                    <h3 class="text-xs font-black text-white">
+
+                      Backend services
+
+                    </h3>
+
+                    <p class="mt-1 text-[9px] text-white/80">
+
+                      Java · Spring Boot · REST APIs
+
+                    </p>
+
+                  </div>
+
+                </div>
+
+                <span class="text-[9px] font-black text-white">
+
+                  API
+
+                </span>
+
+              </div>
+
+            </div>
+
+
+            <!-- CONNECTOR -->
+            <div class="text-center text-xl
+                        font-black text-[#E94132]">
+
+              ↓
+
+            </div>
+
+
+            <!-- DATABASE -->
+            <div class="rounded-xl border-2 border-[#251D19]
+                        bg-[#FFF4DC] p-4">
+
+              <div class="flex items-center
+                          justify-between gap-3">
+
+                <div class="flex items-center gap-3">
+
+                  <span class="flex h-9 w-9
+                               items-center justify-center
+                               rounded-lg border-2
+                               border-[#251D19]
+                               bg-[#F4C94F]
+                               text-xs font-black text-[#251D19]">
+
+                    03
+
+                  </span>
+
+                  <div>
+
+                    <h3 class="text-xs font-black
+                               text-[#251D19]">
+
+                      Database
+
+                    </h3>
+
+                    <p class="mt-1 text-[9px]
+                              text-[#8A7D6E]">
+
+                      MySQL · Hibernate · Spring Data JPA
+
+                    </p>
+
+                  </div>
+
+                </div>
+
+                <span class="text-[9px] font-black
+                             text-[#E94132]">
+
+                  DATA
+
+                </span>
+
+              </div>
+
             </div>
 
           </div>
 
-          <span class="text-[8px] font-bold text-navy">API</span>
 
-        </div>
+          <!-- INFRASTRUCTURE -->
+          <div class="mt-6 border-t-2 border-dashed
+                      border-[#251D19]/20 pt-5">
 
-        <!-- DATABASE -->
-        <div class="bg-white border border-gray-100
-                    flex items-center justify-between p-3">
+            <div class="mb-3 flex items-center
+                        justify-between gap-3">
 
-          <div class="flex items-center gap-3">
+              <p class="text-[9px] font-black
+                        tracking-[0.12em] text-[#251D19]">
 
-            <span class="text-[9px] text-gray-400">03</span>
+                INFRASTRUCTURE & SECURITY
 
-            <div>
-              <h3 class="text-[11px] font-semibold text-navy">
-                Database
-              </h3>
-
-              <p class="text-[9px] text-gray-400">
-                MySQL · Hibernate · Spring Data JPA
               </p>
+
+              <span class="text-[8px] font-bold
+                           text-[#9A8977]">
+
+                04 / DEPLOYMENT
+
+              </span>
+
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+
+              <span class="rounded-lg border border-[#251D19]/30
+                           bg-[#FFF4DC] px-3 py-2
+                           text-[9px] font-bold text-[#51463C]">
+
+                Microservices
+
+              </span>
+
+              <span class="rounded-lg border border-[#251D19]/30
+                           bg-[#FFF4DC] px-3 py-2
+                           text-[9px] font-bold text-[#51463C]">
+
+                Docker
+
+              </span>
+
+              <span class="rounded-lg border border-[#251D19]/30
+                           bg-[#FFF4DC] px-3 py-2
+                           text-[9px] font-bold text-[#51463C]">
+
+                AWS
+
+              </span>
+
+              <span class="rounded-lg border border-[#251D19]/30
+                           bg-[#FFF4DC] px-3 py-2
+                           text-[9px] font-bold text-[#51463C]">
+
+                JWT Security
+
+              </span>
+
             </div>
 
           </div>
-
-          <span class="text-[8px] font-bold text-navy">DATA</span>
-
-        </div>
-
-      </div>
-
-      <!-- INFRASTRUCTURE -->
-      <div class="border-t border-gray-200 mt-5 pt-4">
-
-        <div class="flex justify-between items-center mb-3">
-
-          <span class="section-label">
-            INFRASTRUCTURE & SECURITY
-          </span>
-
-          <span class="text-[8px] text-gray-500">
-            02 / DEPLOYMENT
-          </span>
-
-        </div>
-
-        <div class="flex flex-wrap gap-2">
-
-          <span class="tag">Microservices</span>
-          <span class="tag">Docker</span>
-          <span class="tag">AWS</span>
-          <span class="tag">JWT Security</span>
 
         </div>
 

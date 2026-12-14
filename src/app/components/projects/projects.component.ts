@@ -7,11 +7,10 @@ import { Component } from '@angular/core';
 })
 export class ProjectsComponent {
 
+  
   projects = [
 
-    // =====================================
     // PROJECT 01 - CITYWATCH
-    // =====================================
 
     {
       category: 'COMMUNITY SAFETY PLATFORM',
@@ -85,17 +84,12 @@ export class ProjectsComponent {
         }
       ],
 
-      headerClass: 'bg-gradient-to-br from-blue-950 via-[#142B55] to-[#111A2E]',
-      accentText: 'text-cyan-400',
-
       github: 'https://github.com/ChiragS77/citywatch_dockerize',
       demo: null
     },
 
 
-    // =====================================
     // PROJECT 02 - SAKHI
-    // =====================================
 
     {
       category: 'BUSINESS CONSULTING PLATFORM',
@@ -157,9 +151,6 @@ export class ProjectsComponent {
             'Used Spring Boot REST APIs with Spring Data JPA and MySQL for application data management.'
         }
       ],
-
-      headerClass: 'bg-gradient-to-br from-purple-950 via-[#38235F] to-[#111A2E]',
-      accentText: 'text-violet-400',
 
       github: '',
       demo: null
